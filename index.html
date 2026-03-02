@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Hitung Cepat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="soal">
+            <input readonly type="number" placeholder="angka 1" class="a1" id="angka1">
+            <select class="btn" id="operator">
+                <option value="+">+</option>
+                <option value="-">-</option>
+                <option value="*">×</option>
+                <option value="/">÷</option>
+            </select>
+            <input readonly type="number" placeholder="angka 2" class="a2" id="angka2">
+            <button class="btn hasil">=</button>
+            <input type="number" placeholder="Masukkan hasil" class="jawaban">
+        </div>
+        <button class="btn btnR">Reset</button>
+        <span class="ax"></span>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
